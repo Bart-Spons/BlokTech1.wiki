@@ -1,0 +1,3 @@
+#Hier de wireframes die ik heb gemaakt in HTML & CSS
+
+![wireframeweek1](https://user-images.githubusercontent.com/62010539/219943613-fc5e24fc-5ec7-4f0b-8d9d-7334cd4d176e.png)
