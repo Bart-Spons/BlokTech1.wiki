@@ -4,7 +4,7 @@
 * [Job Stories](https://github.com/Bart-Spons/BlokTech1/wiki/Job-stories)
 * [Requirements](https://github.com/Bart-Spons/BlokTech1/wiki/Requirements)
 * [Design & Styling](https://github.com/Bart-Spons/BlokTech1/wiki/Design-&-Styling)
-* [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
+* [Interface](https://github.com/Bart-Spons/BlokTech1/wiki/Interface)
 
 ## Configuration | 
 * [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
