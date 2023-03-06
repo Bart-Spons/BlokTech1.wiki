@@ -20,7 +20,7 @@ Er is iets nieuw (groen)
 
 `Git push`
 
-### Hoe ziet dit uit in de terminal
+### ❓ Hoe ziet dit uit in de terminal
 <img width="890" alt="image" src="https://user-images.githubusercontent.com/62010539/223102962-85cef6e2-56e3-4f84-aa04-82625767a1b8.png">
 
 
