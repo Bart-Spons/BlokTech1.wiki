@@ -9,6 +9,8 @@ Issue toevoegen
 
 # Frontend
 
+
 # Backend
 
 # Feedback
+![octocat-1675687996343](https://user-images.githubusercontent.com/62010539/223084401-6fedae23-61c5-4d82-89d4-cfec73f640f4.png)
