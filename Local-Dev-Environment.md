@@ -8,11 +8,9 @@ Sinds het begin van dit schooljaar ben ik Visual Studio Code gaan gebruiken en i
 
 ## ⚙️ Extensions & settings
 
-What themes and fonts are you using and why?
-- dark+
-- Cascade Mono
+- dark+ theme
+- Cascade Mono ( font)
 
-Do you use any specific extensions that you find handy?
 - live server
 - live server preview
 - html hint
