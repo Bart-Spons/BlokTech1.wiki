@@ -6,7 +6,7 @@
 - Naam van de speler zichbaar
 - Positie van de speler moet te zien zijn
 - Woonplaats van de speler moet te zien zijn
-- Hartje werkend
+- Filteren op positie van de spelers
 
 
 ### Should have
