@@ -1,56 +1,26 @@
-### Idee 1
+## 5 Job stories
 
-Voor: Als ik niet genoeg spelers in mijn team heb.
+Template: Wanneer.....dan.... zodat....
 
-Tijdens: Dan ga ik vervanging zoeken. 
+1. **Wanneer** ik niet genoeg spelers in mijn team heb **dan** ga ik vervanging zoeken **zodat** de wedstrijd toch kan doorgaan.
 
-Na: Zodat de wedstrijd toch kan doorgaan.
+1. **Wanneer** ik niemand heb om mee te voetballen **dan** ga ik zoeken naar mensen van mijn leeftijd **zodat** kunnen samen gaan voetballen.
 
+1. **Wanneer** ik samen naar een voetbalwedstrijd wil gaan kijken maar ik wil niet alleen gaan **dan** zoek ik naar iemand die ook fan is van dezelfde club **zodat** we samen kunnen gaan.
 
-### Idee 2
+1. **Wanneer** je naar een concert wil gaan met iemand maar je bent alleen **dan** zoek je mensen mensen met dezelfde muzieksmaak **zodat** je samen naar een concert kunt gaan.
 
-Voor: Als ik niemand heb om mee te voetballen, 
-
-Tijdens: Dan ga ik zoeken naar mensen van mijn leeftijd. 
-
-Na: We kunnen samen gaan voetballen.
-
-
-### Idee 3
-
-Voor: Als ik samen naar een voetbalwedstrijd wil gaan kijken maar ik wil niet alleen gaan. 
-
-Tijdens: Dan zoek ik naar iemand die ook fan is van dezelfde club
-
-Na: Om er zo voor te zorgen dat we samen kunnen gaan.
-
-
-### Idee 4
-
-Voor: Je wil naar een concert gaan met iemand maar je bent alleen.
-
-Tijdens: Je gaat mensen zoeken met dezelfde muzieksmaak.
-
-Na: Kom in contact met elkaar en ga samen naar een concert.
-
-
-### Idee 5
-
-Voor: Je wilt een leesclub beginnen met boeken van Stephen King.
-
-Tijdens: Je zoekt mensen die boeken lezen van dezelfde schrijver.
-
-Na: Je komt in contact met deze mensen en gaat hun ontmoeten.
+1. **Wanneer** je een leesclub wilt beginnen met de boeken van Stephen King **dan** zoek je mensen die boeken lezen van dezelfde schrijver **zodat** je met hun kunt ontmoeten.
 
 
 
 ### **Gekozen idee: 1**
 
-**Als** ik niet genoeg spelers in mijn team heb, _dan_ ga ik vervanging zoeken. `Zodat` de wedstrijd toch kan doorgaan.
+**Als** ik niet genoeg spelers in mijn team heb, **dan** ga ik vervanging zoeken. **Zodat** de wedstrijd toch kan doorgaan.
 
 **Als** = situatie 
 
-_Dan_ = motivatie 
+**Dan** = motivatie 
 
-`Zodat` = verwachte uitkomst
+**Zodat** = verwachte uitkomst
 
