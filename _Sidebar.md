@@ -12,6 +12,12 @@
 * [Linters and Standards](https://github.com/cmda-bt/pt-course-21-22/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
 
+## Weekly recap
+* [Week1](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
+* [Week2](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
+* [Week3](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
+* [Week4](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
+
 ## Server-side | 
 * [Templating engine](https://github.com/cmda-bt/pt-course-21-22/wiki/templating)
 * [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
