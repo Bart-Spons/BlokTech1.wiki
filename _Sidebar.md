@@ -12,12 +12,6 @@
 * [Linters and Standards](https://github.com/Bart-Spons/BlokTech1/wiki/Linters-and-Standards)
 * [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
 
-## Weekly recap
-* [Week1](https://github.com/Bart-Spons/BlokTech1/wiki/Week1)
-* [Week2](https://github.com/Bart-Spons/BlokTech1/wiki/Week2)
-* [Week3](https://github.com/Bart-Spons/BlokTech1/wiki/Week3)
-* [Week4](https://github.com/Bart-Spons/BlokTech1/wiki/Week4)
-
 ## Server-side | 
 * [Templating engine](https://github.com/cmda-bt/pt-course-21-22/wiki/templating)
 * [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
