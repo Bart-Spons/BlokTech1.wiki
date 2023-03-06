@@ -7,26 +7,19 @@ Voor versiebeheer gebruik ik [GIT](https://git-scm.com/). Dit is een gratis en o
 # 🤖 Git gebruiken
 
 Bestanden uploaden naar github via de terminal
+1. Zorg dat je in de juiste folder zit (gebruik `cd` om daar te komen)
+1. `Git add .` Als je een `.` gebruikt doe je de verandering van alle bestanden selecteren, je kunt ook een specifiek bestand aanpassen. Dit doe je door de de `.` te vervangen door de naam van het bestand.
 
-`Git add .`
+1. `Git status` 
+Er is iets nieuw (groen).
 
-`Git status`
-Er is iets nieuw (groen)
+1. `Git commit -m “bericht”` "Bericht" moet je vervangen voor een korte duidelijke omschrijving van de aanpassing.
 
-`Git commit -m “bericht”`
+1. `Git remote -v` Dit is je link naar github.
 
-`Git remote -v`
-(Link GitHub)
-
-`Git push`
+1. `Git push` Als je geen error krijgt zijn de veranderingen te zien op github!
 
 ### ❓ Hoe ziet dit uit in de terminal
 <img width="890" alt="image" src="https://user-images.githubusercontent.com/62010539/223102962-85cef6e2-56e3-4f84-aa04-82625767a1b8.png">
 
 
-Do you use the commandline and what commands do you typically use?
-Do you use a GUI or the version control build into your code editor?
-Did you encouter any problems while setting up GitHub?
-
-Are you using SSH or personal access token?
-Did you have any merge conflicts or problems when merging?
