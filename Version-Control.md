@@ -4,7 +4,7 @@ Version control is een systeem waarbij je versies van een bestand/project kan op
 
 #  Git
 
-Voor versiebeheer gebruik ik GIT (Do you use different branches for different features?)
+Voor versiebeheer gebruik ik [GIT](https://git-scm.com/). Dit is een gratis en open-source versiebeheersysteem voor het bijhouden van wijzigingen in de broncode tijdens de softwareontwikkeling. Git kun je gebruiken in de terminal om commits te maken en je code pushen. Je kunt dus aan de code werken zonder deze te veranderen op github mocht het niet lukken of stel je loopt vast. Als je je code goed hebt aangepast en het een redelijk grote verandering is in je project raad ik je aan op dit dan te _pushen_ naar je github.
 
 # 🤖 Git gebruiken
 
