@@ -12,3 +12,15 @@ Op deze manier kan de ontwikkelaar ervoor zorgen dat zijn functie door iedereen 
 ## Voorbeeld
 ![image](https://user-images.githubusercontent.com/62010539/223399299-891b8df2-d2fc-458d-8de1-df22b8f6f5bb.png)
 
+## Uitleg
+Ik de afbeelding hierboven zie je een taartpunt.
+
+**HTML**: de cake 
+
+**CSS**: de glazuur 
+
+**Javascript**: de toppings 
+
+Als je de javascript of css uitzet/weglaat blijft de taart toch een taart.
+
+
