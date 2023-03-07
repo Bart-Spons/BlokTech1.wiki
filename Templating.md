@@ -7,3 +7,5 @@ Door middel van een template engine kan een developer content op een webpagina d
 
 ## Ejs
 Uiteindelijk heb ik voor de templating engine ejs gekozen. Ejs is niet bij iedere developer en docent op school even geliefd maar tijdens het testen was ik hier positief verrast door. Ik heb niet veel problemen gehad met het installeren en testen van ejs in tegenstelling tot de andere twee templating engines die ik het getest.
+
+![image](https://user-images.githubusercontent.com/62010539/223429443-d18e6a1b-e8bc-42c5-a7ea-b2ea0210e45b.png)
