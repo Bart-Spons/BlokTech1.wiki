@@ -5,7 +5,6 @@ Je wilt een voetbalteam oprichten of je hebt al een team en zoekt nog spelers. D
 
 Er is allerlei informatie te vinden over deze spelers zoals:
 - Leeftijd
-- Geslacht
 - Positie
 - Woonplaats
 
