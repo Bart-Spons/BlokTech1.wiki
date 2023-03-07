@@ -5,5 +5,5 @@ Door middel van een template engine kan een developer content op een webpagina d
 * handlebars
 * express handlebars
 
-Ejs
+## Ejs
 Uiteindelijk heb ik voor de templating engine ejs gekozen. Ejs is niet bij iedere developer en docent op school even geliefd maar tijdens het testen was ik hier positief verrast door. Ik heb niet veel problemen gehad met het installeren en testen van ejs in tegenstelling tot de andere twee templating engines die ik het getest.
