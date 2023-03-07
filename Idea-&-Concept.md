@@ -10,3 +10,5 @@ Er is allerlei informatie te vinden over deze spelers zoals:
 - Woonplaats
 
 Aan de hand van deze gegevens kun je een speler zoeken die bij jou team past en kan meedoen met de wedstrijden.
+
+![](https://thumbs.gfycat.com/PlushImpureAlbertosaurus-size_restricted.gif)
