@@ -21,6 +21,12 @@ Ik de afbeelding hierboven zie je een taartpunt.
 
 **Javascript**: de toppings 
 
-Als je de javascript of css uitzet/weglaat blijft de taart toch een taart.
+De HTML van de taart de pagina met de semantisch correcte HTML, zonder CSS en client side JavaScript. Hoewel dat deze taart niet helemaal aangekleed is, vervult hij nog wel zijn functie als een taart. Hij kan nog steeds gewoon opgegeten worden.
+
+De HTML en CSS taart staat voor de pagina met zowel de semantisch correcte HTML en CSS. Dit stukje taart met glazuur functioneert nog steeds hetzelfde als zonder glazuur. Als we dit stukje zien als een website dan is deze pagina ziet deze pagina beter uit en zorgt dus voor een algehele ervaring wat beter.
+
+De HTML, CSS en client side JavaScript. Deze taart functioneert hetzelfde als zijn voorganger, maar is op het gebied van ervaring en uitstraling nog beter. Dit wordt hier weergegeven met de toevoeging de toppings op dit stukje van taart.
+
+**Korthom: Als je de javascript en/of css uitzet/weglaat blijft de taart toch een taart.**
 
 
