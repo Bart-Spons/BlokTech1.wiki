@@ -8,24 +8,20 @@ Write about what client or third party you researched and why you used specific 
 
 Schrijf over die melding api, screenshot van code
 
+## Wat is een API?
+Een API (Application Programming Interface) is een hulpmiddel waarmee softwaretoepassingen met elkaar kunnen communiceren en gegevens kunnen uitwisselen. Het fungeert als een interface tussen verschillende softwareprogramma's, waardoor ze met elkaar kunnen samenwerken en gegevens kunnen uitwisselen op een gestructureerde en gecontroleerde manier.
+
+## Een simpel voorbeeld
+Een website maken die de locatie van een bedrijf op een kaart laat zien. In plaats van zelf een kaart te maken, kan de website gebruikmaken van de API van Google Maps om de kaartfunctionaliteit te integreren in de website. Dit bespaard moeite en de gegevens blijven up-to-date.
+
+Met behulp van de API kan de website gemakkelijk communiceren met de servers van Google Maps en gegevens uitwisselen, zodat de kaart correct wordt weergegeven op de website. 
+
 ## Mijn API
-### Beginscherm
-<img width="688" alt="image" src="https://user-images.githubusercontent.com/62010539/223437106-9f3e222c-4a22-4784-ae30-63b5ab855021.png">
+Mijn idee was om een API toe te voegen die motiveren quotes laat zien. Een motiverende quote kan handig zijn in een voetbalapp doordat het spelers kan inspireren en motiveren om hun prestaties te verbeteren. Voetbal is een sport waarbij motivatie en mentale kracht net zo belangrijk zijn als fysieke vaardigheden, dus het is essentieel om spelers te helpen gemotiveerd te blijven en zich te concentreren op hun doelen.
 
-### Klik op 'Notifiy me!'
-<img width="685" alt="image" src="https://user-images.githubusercontent.com/62010539/223435940-3b7590bc-ee81-4675-9246-48c467dac9e8.png">
+Een motiverende quote kan spelers herinneren aan hun doelen, hen aanmoedigen om harder te werken en hun focus scherp houden. Bijvoorbeeld, een citaat van een succesvolle voetballer of coach kan spelers inspireren om hun vaardigheden te verbeteren en hun prestaties op het veld te maximaliseren. Een citaat over doorzettingsvermogen en volharding kan spelers helpen om te blijven werken aan hun doelen, zelfs als het even tegenzit.
 
-###Klik op blokkeren
-<img width="963" alt="image" src="https://user-images.githubusercontent.com/62010539/223436618-651306af-9186-48a4-b94e-6e8761e3eeac.png">
-
-## Uitleg
+## Hoe ziet mijn API eruit?
 
 
-## Code
-### HTML
-<img width="1023" alt="image" src="https://user-images.githubusercontent.com/62010539/223437651-f65f7a3d-bfd7-48d0-81ce-2b581d892d74.png">
-
-
-### Javascript
-<img width="1097" alt="image" src="https://user-images.githubusercontent.com/62010539/223437529-4ea8fdae-eb1a-4a43-98bf-03f5f62a1017.png">
 
