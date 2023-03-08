@@ -6,12 +6,12 @@ Een website maken die de locatie van een bedrijf op een kaart laat zien. In plaa
 
 Met behulp van de API kan de website gemakkelijk communiceren met de servers van Google Maps en gegevens uitwisselen, zodat de kaart correct wordt weergegeven op de website. 
 
-## Mijn API
+## 👨‍💻 Mijn API
 Mijn idee was om een API toe te voegen die motiveren quotes laat zien. Een motiverende quote kan handig zijn in een voetbalapp doordat het spelers kan inspireren en motiveren om hun prestaties te verbeteren. Voetbal is een sport waarbij motivatie en mentale kracht net zo belangrijk zijn als fysieke vaardigheden, dus het is essentieel om spelers te helpen gemotiveerd te blijven en zich te concentreren op hun doelen.
 
 Een motiverende quote kan spelers herinneren aan hun doelen, hen aanmoedigen om harder te werken en hun focus scherp houden. Bijvoorbeeld, een citaat van een succesvolle voetballer of coach kan spelers inspireren om hun vaardigheden te verbeteren en hun prestaties op het veld te maximaliseren. Een citaat over doorzettingsvermogen en volharding kan spelers helpen om te blijven werken aan hun doelen, zelfs als het even tegenzit.
 
-## Hoe moet je mijn API gebruiken?
+## 💻 Hoe moet je mijn API gebruiken?
 Stappenplan
 1. Ga naar [api-ninjas.com](https://api-ninjas.com)
 1. maak een account en ontvang jouw persoonlijke api key
