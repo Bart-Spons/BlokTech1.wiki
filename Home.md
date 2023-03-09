@@ -1,5 +1,7 @@
 # Welcome to the BlokTech1 wiki van Bart!
 
+Maak een banner !!!
+
 ## Mijn idee
 
 Je wilt een voetbalteam oprichten of je hebt al een team en zoekt nog spelers. Dit is natuurlijk moeilijk om ergens spelers te vinden die bij je team passen. Door gebruik te maken van app kun je zien welke mensen nog zoekende zijn naar een team.
