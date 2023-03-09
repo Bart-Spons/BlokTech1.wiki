@@ -15,7 +15,7 @@
 ## Server-side | 
 * [Templating engine](https://github.com/Bart-Spons/BlokTech1/wiki/Templating)
 * [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
-* [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
+* [Database structure](https://github.com/Bart-Spons/BlokTech1/wiki/Database)
 
 ## Client-side | 
 * [Progressive Enhancement](https://github.com/Bart-Spons/BlokTech1/wiki/Progressive-enhancement)
