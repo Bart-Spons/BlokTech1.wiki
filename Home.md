@@ -10,6 +10,7 @@ Je wilt een voetbalteam oprichten of je hebt al een team en zoekt nog spelers. D
 
 Als feature ga ik een filter functie doorsturen, bij iedere persoon zijn een aantal gegevens te zien:
 
+- Naam
 - Positie
 - Woonplaats
 
