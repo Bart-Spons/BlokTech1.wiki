@@ -2,3 +2,8 @@
 Een client-side component is een stukje code dat op de computer van de gebruiker (in de webbrowser) wordt uitgevoerd en dat helpt bij het maken van interactieve en dynamische webpagina's. Het kan bijvoorbeeld bestaan uit HTML, CSS en JavaScript. Deze componenten worden vaak gebruikt in webontwikkelingsframeworks om grote webapplicaties in kleinere, herbruikbare delen op te delen. Dit maakt het gemakkelijker om de code te beheren en te onderhouden. Door meer van de verwerking aan de kant van de gebruiker te doen, kan de prestatie van webapplicaties verbeteren omdat er minder gegevens tussen de client en de server moeten worden uitgewisseld. Dit zorgt voor een betere gebruikerservaring omdat de pagina's sneller kunnen worden geladen en responsiever zijn.
 
 ## Hoe heb ik dit toegepast?
+- filter via back-end, werkt zonder javascript.
+- mensen toevoegen via back-end, werkt zonder javascript.
+- Search pagina, "iedere" krijgt om de 5 seconden een andere kleur om dit te benadrukken. Dit werkt niet als de javascript uitstaat.
+- API werkt zonder javascript
+- Partials gebruikt voor header en footer
