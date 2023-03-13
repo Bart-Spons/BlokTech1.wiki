@@ -13,6 +13,10 @@ Slim dat je je jobstories opdeelt, ik was er alleen even verward door dus missch
 Verder is er nog weinig code om wat over te zeggen, maar dit is ook je issue van week twee dus dat snap ik. Ga zo door :)
 
 ## Week3
-
+HTML en CSS gemaakt
 
 ## Week4
+Ik had een filter gemaakt in de front-end, dit werkte goed. Ik had dit laten zien aan de student assistent. Ik kreeg te horen dat ik de filter moest maken via de backend. Als Javascript namelijk uitgezet wordt moet de filter alsnog werken (progressive enhancement), dat is nu niet het geval. 
+
+## Week5
+Filter gemaakt in backend en mensen toevoegen.
