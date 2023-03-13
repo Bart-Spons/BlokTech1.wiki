@@ -7,3 +7,12 @@ Tip: Tip: vermeld files die niet op de repo horen in een .gitignore file, dan wo
 
 ## Week2
 De tip van week1 heb ik verwerkt
+
+Tip: Je zou misschien alvast kunnen kijken naar een mappenstructuur om aan te houden tijdens dit project. Zo heb je bijvoorbeeld een static mapje nodig met daarin al je content zoals css, images, scripts etc.
+Slim dat je je jobstories opdeelt, ik was er alleen even verward door dus misschien kan je iets meer spelen met markdown en wat andere styling. (optioneel of course). Bij je requirementslist zou je wat meer bullet points kunnen toevoegen per onderdeel van de MoSCoW methode. (en er staat nu won't gave ;) )
+Verder is er nog weinig code om wat over te zeggen, maar dit is ook je issue van week twee dus dat snap ik. Ga zo door :)
+
+## Week3
+
+
+## Week4
