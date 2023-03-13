@@ -1,15 +1,14 @@
-## Titel
+## 🕹️ ESLint
+ESLint is een populaire en configureerbare linter die het mogelijk maakt om eigen regels te definiëren of vooraf gedefinieerde regels te gebruiken om fouten en inconsistenties in de code te vinden en te rapporteren. Het biedt een breed scala aan plug-ins en integraties met andere tools, waardoor het een veelzijdige en krachtige tool is om de kwaliteit van de code te controleren.
 
-Write about how you implemented linters and how you researched them.
+## 🕹️ JSLint
+JSLint is daarentegen een meer opiniërende en strikte linter die zich richt op het handhaven van specifieke coderingspraktijken en -standaarden. Het is ontworpen als een conservatieve tool die bepaalde coderingspatronen ontmoedigt en een meer gestructureerde en gedisciplineerde aanpak van codering aanmoedigt.
 
-* What linters did you research and why did you chose a specific linter to install into your project?
-* What formatters did you research and why did you chose a specific linter to install into your project?
-* How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
-* How did you configure the linters and what rules are you using?
+### Keuze?
+Beide ESLint en JSLint zijn tools die helpen bij het linten van JavaScript-code, maar ze verschillen in aanpak en mogelijkheden.
+- **ESLint**, ik vind het fijn als ik bugs heb dat ik precies weet welke regel de fout staat. Zo hoef ben ik zelf niet veel tijd kwijt met het zoeken van de foute code.
 
-## stylelint
-gebruikte ik al
+## 🕹️ Stylelint
+De Stylelint-tool is ontworpen om de kwaliteit van uw CSS-code te verbeteren en werkt als een extensie in Visual Studio Code. Deze tool biedt automatische feedback over de naleving van de codeer regels, zodat u uw codebase schoon en georganiseerd kunt houden. Door kleine waarschuwingen te geven over ongebruikte CSS-regels en meer ernstige problemen zoals ongeldige syntax en ontoegankelijkheid aan te pakken, helpt Stylelint u om uw CSS-code te verbeteren.
 
-
-## es lint of JSlint
-- vergelijken
+Ik gebruik sinds het begin van de opleiding Stylelint. Ik ben hier erg tevreden over en raad dit zeker mensen aan. 
