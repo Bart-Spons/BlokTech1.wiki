@@ -1,5 +1,3 @@
-# Deployment opties
-
 ## 🤔 Heroku of AWS Elastic Beanstalk
 
 Voordat IkWilVoetballen te bezoeken is moet ik de applicatie deployen. Ik heb besloten om Heroku of AWS Elastic Beanstalk te gebruiken voor deze taak. Deze twee hebben ieder zijn voor- en nadelen.
