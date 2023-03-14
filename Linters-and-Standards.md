@@ -10,7 +10,7 @@ Beide ESLint en JSLint zijn tools die helpen bij het linten van JavaScript-code,
 
 Er wordt een bestand aangmaakt als je **ESLint** installeert via de terminal, dit bestand ziet er alsvolgt:
 
-<img width="613" alt="image" src="https://user-images.githubusercontent.com/62010539/224972457-e2fbef95-bf8f-46ff-8591-eda92c2a2f09.png">
+<img width="737" alt="image" src="https://user-images.githubusercontent.com/62010539/224988016-b6e822fa-1bfe-4807-bf9c-d4eceae56e15.png">
 
 
 ## 🕹️ Stylelint
