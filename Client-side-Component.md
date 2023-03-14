@@ -5,7 +5,7 @@ Een client-side component is een stukje code dat op de computer van de gebruiker
 - Filter, de client kan voetballers filteren op positie.
 - Client kan voetballers toevoegen
 - Tekst op de search pagina, "iedere" veranderd elke 5 seconden van kleur omdat dit een belangrijk woord is.
-- API](https://github.com/Bart-Spons/BlokTech1/wiki/API)
+- [API](https://github.com/Bart-Spons/BlokTech1/wiki/API)
 - Partials 
 
 ## ✅ Wat werkt zonder javascript?
