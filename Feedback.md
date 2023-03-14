@@ -25,6 +25,6 @@ Ik had een filter gemaakt in de front-end, dit werkte goed. Ik had dit laten zie
 **Tip**: Maak in ejs een form en doe met app.post dit versturen. Dit heb ik verwerkt en na lang proberen is het gelukt. Ik had dit aan de student assistent laten zien en hij vond dat ik het goed gedaan had.
 
 ## Week5
-Het is voor de client mogelijk om mensen toe te voegen. Ook kan de client dan vervolgens deze gebruiken gaan zoeken in de lijs door middel van de filter functie.
+Het is voor de client mogelijk om mensen toe te voegen. Ook kan de client dan vervolgens deze gebruiken gaan zoeken in de lijs door middel van de filter functie. Als de javascript uitstaat werkt dit ook, ik heb nagedacht over mijn [progressive enhancement](https://github.com/Bart-Spons/BlokTech1/wiki/Progressive-enhancement) en hier toegepast.
 
-Tip: De student assistent gaf me de tip veel afbeeldingen te gebruiken en icoontjes toe te voegen.
+**Tip**: De student assistent gaf me de tip veel afbeeldingen te gebruiken en icoontjes toe te voegen.
