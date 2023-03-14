@@ -14,7 +14,7 @@ Heroku is over het algemeen eenvoudiger in gebruik en vereist minder configurati
 
 ***
 
-# ⁉️ Keuze?
+# ⁉️ Keuze
 
 De keuze voor Heroku was mede gebaseerd op positieve feedback van mijn medestudenten. Daarnaast biedt Heroku een zeer overzichtelijke en uitgebreide documentatie en kan het worden gebruikt via de terminal. Ik heb tijdens dit vak de terminal veel gebruikt en het leek mij handig om ook voor het deployen gebruik te maken van de terminal. Wat natuurlijk ook heel belangrijk is, is de prijs. Deze is voor een groot deel gratis te gebruiken.
 
