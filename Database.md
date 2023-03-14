@@ -11,7 +11,7 @@ Ik maak voor mijn database gebruik van [MongoDB](https://www.mongodb.com/). Deze
 <img width="643" alt="image" src="https://user-images.githubusercontent.com/62010539/224481219-0eeeb567-4a12-47b2-a865-15fd64d0858f.png">
 
 ## Via EJS
-Je kunt natuurlijk via MongoDB gegevens invoeren maar ik heb mijn database met node.js verbonden aan mij project en het is ook mogelijk om via de add.ejs pagina een gebruiker te te voegen. Ik dit voorbeeld voeg ik Johan toe, een aanvaller uit Amsterdam.
+Je kunt natuurlijk via MongoDB gegevens invoeren maar ik heb mijn database met node.js verbonden aan mij project en het is ook mogelijk om via de add.ejs pagina een gebruiker te te voegen. Ik dit voorbeeld voeg ik Johan toe, een aanvaller uit Amsterdam. Vervolgens ga ik naar de zoek pagina en ga ik filteren op aanvallers. Dan is Johan te zien in de lijst
 
 ![johan](https://user-images.githubusercontent.com/62010539/224481616-aa84f2b7-85e0-4ab7-8c97-178861928e5a.png)
 
