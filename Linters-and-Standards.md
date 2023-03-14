@@ -10,6 +10,8 @@ Beide ESLint en JSLint zijn tools die helpen bij het linten van JavaScript-code,
 
 Er wordt een bestand aangmaakt als je **ESLint** installeert via de terminal, dit bestand ziet er alsvolgt:
 
+- ik heb zelf de volgende regel toegevoegd:  `"semi": true // Als deze setting 'true' is dan wordt na elke regel een punt komma neergezet`
+
 <img width="737" alt="image" src="https://user-images.githubusercontent.com/62010539/224988016-b6e822fa-1bfe-4807-bf9c-d4eceae56e15.png">
 
 
