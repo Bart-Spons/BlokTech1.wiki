@@ -1,6 +1,7 @@
 # Welcome to the BlokTech1 wiki van Bart!
 
-![image](https://user-images.githubusercontent.com/62010539/224105798-8b8cadc0-05f0-4784-84a8-ea59754715f8.png)
+![logo](https://user-images.githubusercontent.com/62010539/225015406-6371a49e-0667-40fa-b9e0-0a389575e45b.png)
+
 
 ## Mijn idee
 
