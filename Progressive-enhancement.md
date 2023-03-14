@@ -29,4 +29,11 @@ De HTML, CSS en client side JavaScript. Deze taart functioneert hetzelfde als zi
 
 **Korthom: Als je de javascript en/of css uitzet/weglaat blijft de taart toch een taart.**
 
+## Hoe heb ik dit voor mijn applicatie gebruikt?
+De tekst "iedere" op de Search pagina. Deze tekst krijgt om de 5 seconden een andere kleur om dit woord te benadrukken. Dit werkt niet als de javascript uitstaat. Als de javascript uitstaat dan werkt de website nog steeds naar behoren.
+
+<img width="375" alt="image" src="https://user-images.githubusercontent.com/62010539/224994964-4b422729-c73b-4ec6-ac2a-583cd8f15c39.png">
+
+<img width="372" alt="image" src="https://user-images.githubusercontent.com/62010539/224994318-ddf19833-f495-4686-95dd-8879f97a68a6.png">
+
 
