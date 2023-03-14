@@ -22,5 +22,7 @@ EJS werkt ongeveer hetzelfde als HTML, beide worden gebruikt voor het weergeven 
 ## Week4
 Ik had een filter gemaakt in de front-end, dit werkte goed. Ik had dit laten zien aan de student assistent. Ik kreeg te horen dat ik de filter moest maken via de backend. Als Javascript namelijk uitgezet wordt moet de filter alsnog werken (progressive enhancement), dat is nu niet het geval. 
 
+Tip: Maak in ejs een form en doe met app.post dit versturen. Dit heb ik verwerkt en na lang proberen 
+
 ## Week5
-Filter gemaakt in backend en mensen toevoegen.
+Filter gemaakt in backend en het is voor de client mogelijk om mensen toe te voegen.
