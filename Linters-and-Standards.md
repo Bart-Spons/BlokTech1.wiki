@@ -8,6 +8,11 @@ JSLint is in vergelijking met ESLint een meer opiniërende en strikte linter die
 Beide ESLint en JSLint zijn tools die helpen bij het linten van JavaScript-code, maar ze verschillen in aanpak en mogelijkheden.
 - **ESLint**, ik vind het fijn als ik bugs heb dat ik precies weet welke regel de fout staat. Zo hoef ben ik zelf niet veel tijd kwijt met het zoeken van de foute code.
 
+Er wordt een bestand aangmaakt als je **ESLint** installeert via de terminal, dit bestand ziet er alsvolgt:
+
+<img width="613" alt="image" src="https://user-images.githubusercontent.com/62010539/224972457-e2fbef95-bf8f-46ff-8591-eda92c2a2f09.png">
+
+
 ## 🕹️ Stylelint
 De Stylelint-tool is ontworpen om de kwaliteit van uw CSS-code te verbeteren en werkt als een extensie in Visual Studio Code. Deze tool biedt automatische feedback over de naleving van de codeer regels, zodat u uw codebase schoon en georganiseerd kunt houden. Door kleine waarschuwingen te geven over ongebruikte CSS-regels en meer ernstige problemen zoals ongeldige syntax en ontoegankelijkheid aan te pakken, helpt Stylelint u om uw CSS-code te verbeteren.
 
