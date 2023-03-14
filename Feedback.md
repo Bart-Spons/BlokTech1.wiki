@@ -13,7 +13,11 @@ Slim dat je je jobstories opdeelt, ik was er alleen even verward door dus missch
 Verder is er nog weinig code om wat over te zeggen, maar dit is ook je issue van week twee dus dat snap ik. Ga zo door :)
 
 ## Week3
-HTML en CSS gemaakt
+De HTML en CSS lokaal gemaakt. Ik had tijdens de les feedback gevraagd aan mijn docent. Hij vond de HTML en CSS als goed uitzien. 
+
+Tip: Zet de HTML om in EJS en voeg deze toe aa github. 
+
+EJS werkt ongeveer hetzelfde als HTML, beide worden gebruikt voor het weergeven van webpagina's. EJS kan HTML-tags, attributen en JavaScript-code bevatten, waardoor het eenvoudig te integreren is met HTML. Hoewel EJS en HTML vergelijkbare functionaliteiten bieden, hebben ze verschillende syntax en doelen. EJS wordt doorgaans gebruikt voor het dynamisch genereren van HTML-pagina's op basis van gegevens uit een database of API, terwijl HTML voornamelijk wordt gebruikt voor het definiëren van de statische inhoud en structuur van een webpagina.
 
 ## Week4
 Ik had een filter gemaakt in de front-end, dit werkte goed. Ik had dit laten zien aan de student assistent. Ik kreeg te horen dat ik de filter moest maken via de backend. Als Javascript namelijk uitgezet wordt moet de filter alsnog werken (progressive enhancement), dat is nu niet het geval. 
