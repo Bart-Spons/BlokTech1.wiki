@@ -24,4 +24,4 @@
 
 ## Meta | 
 * [Feedback](https://github.com/Bart-Spons/BlokTech1/wiki/Feedback)
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
+* [Resources](https://github.com/Bart-Spons/BlokTech1/wiki/Resources)
