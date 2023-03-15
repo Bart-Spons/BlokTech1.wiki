@@ -1,6 +1,6 @@
 ## Happy flow
 
-<img width="1023" alt="image" src="https://user-images.githubusercontent.com/62010539/225306329-e1ab7910-7fb1-4092-8c5b-edc422b5f742.png">
+<img width="1051" alt="image" src="https://user-images.githubusercontent.com/62010539/225309443-bfadf7a9-0fa4-433b-a7e7-6ce4b77c5ca0.png">
 
 
 ***
