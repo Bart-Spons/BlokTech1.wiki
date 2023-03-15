@@ -8,7 +8,7 @@ Een client-side component is een stukje code dat op de computer van de gebruiker
 - Client kan voetballers toevoegen
 - Tekst op de search pagina, "iedere" veranderd elke 5 seconden van kleur omdat dit een belangrijk woord is.
 - [API](https://github.com/Bart-Spons/BlokTech1/wiki/API)
-- Partials 
+- Partials, header en footer gemaakt op apparte pagina's.
 
 ***
 
