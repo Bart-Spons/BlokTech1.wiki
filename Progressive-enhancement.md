@@ -29,11 +29,24 @@ De HTML, CSS en client side JavaScript. Deze taart functioneert hetzelfde als zi
 
 **Korthom: Als je de javascript en/of css uitzet/weglaat blijft de taart toch een taart.**
 
-## Hoe heb ik dit voor mijn applicatie gebruikt?
+***
+
+# Mijn applicatie
+
+## Met Javascript en CSS
+<img width="1004" alt="image" src="https://user-images.githubusercontent.com/62010539/225312557-58ae1381-d0bf-40bb-8660-c9afe9f7b34b.png">
+
+***
+
+## Zonder Javascript
 De tekst "iedere" op de Search pagina. Deze tekst krijgt om de 5 seconden een andere kleur om dit woord te benadrukken. Dit werkt niet als de javascript uitstaat. Als de javascript uitstaat dan werkt de website nog steeds naar behoren.
 
-<img width="375" alt="image" src="https://user-images.githubusercontent.com/62010539/224994964-4b422729-c73b-4ec6-ac2a-583cd8f15c39.png">
+<img width="994" alt="image" src="https://user-images.githubusercontent.com/62010539/225312482-17ac4409-38ea-42f4-aaf3-12c6a3bafa75.png">
 
-<img width="372" alt="image" src="https://user-images.githubusercontent.com/62010539/224994318-ddf19833-f495-4686-95dd-8879f97a68a6.png">
+***
 
+## Zonder Javascript en CSS
+Alles werkt nog, alleen de foto en de icoontjes in de navbar zijn erg groot. Applicatie is wel nog te gebruiken.
+
+<img width="1048" alt="image" src="https://user-images.githubusercontent.com/62010539/225312677-fe73735e-30e1-49e5-ace7-e70340fda4bd.png">
 
