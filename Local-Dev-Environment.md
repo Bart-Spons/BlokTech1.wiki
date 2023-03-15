@@ -3,8 +3,13 @@ Als je aan het programmeren bent doe je dit altijd in een text-editor. Je hebt h
 ## 👨‍💻 Brackets
 In het begin van de opleiding gebruikte ik nog brackets. Dit had ik leren gebruiken tijdens mijn mbo-4 opleiding en mijn stageperiode die ik toen gelopen had. In het begin van CMD gebruikte ik nog brackets en ik merkte steeds vaker dat deze text-editor niet alle css elementen herkende. Dit werkte uiteraard wel in de browser maar ik kreeg als tip van een docent om over te stappen op Visual Studio Code.
 
+![image](https://user-images.githubusercontent.com/62010539/225315615-051f4490-2642-4ac4-a975-d95893ead5ec.png)
+
 ## 👨‍💻 Visual Studio Code
 Sinds het begin van dit schooljaar ben ik Visual Studio Code gaan gebruiken en ik ben hier heel tevreden over. De extensions die je kunt gebruiken vind ik heel handig, later hier meer over. 
+
+![image](https://user-images.githubusercontent.com/62010539/225315743-c647cf5f-2711-4826-ae0f-d04fe8c66fda.png)
+
 
 ## ⚙️ Settings & Extensions 
 Voor de instellingen gebruik ik **dark+ theme**, dit vind ik fijn als ik lang achter de laptop bezig ben of als ik in de avond bezig ben. Als font gebruik ik **Cascade Mono**. Dit font vind ik erg fijn en ik heb momenteel geen behoefte om dit te veranderen.
