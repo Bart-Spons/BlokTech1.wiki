@@ -30,5 +30,5 @@ Footer: ` <%- include ('footer.ejs') %>`
 ***
 
 # ✅ CSS
-- voetbalveld
-- navi
+- Ik heb rustige kleuren gebruikt. De kleur groen heb ik veel verwerkt, dit is natuurlijk gebaseerd op een voetbalveld. Een voetbalveld is ook groen dus daarom heb ik de keuze gemaakt om deze kleur veel te gebruiken in mijn applicatie.
+- Navigatievalk. Ik heb deze zo gemaakt dat het blokje van de huidige pagina groen kleurt zodat de gebruiker altijd weet op welke pagina hij/zij zich bevind. Dit is handig als een gebruiker nog niet bekend is met mijn applicatie.
