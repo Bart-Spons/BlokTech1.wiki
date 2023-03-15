@@ -26,3 +26,9 @@ Footer: ` <%- include ('footer.ejs') %>`
 
 # ❌ Wat werkt niet zonder javascript?
 - De tekst "iedere" op de Search pagina. Deze tekst krijgt om de 5 seconden een andere kleur om dit woord te benadrukken. Dit werkt niet als de javascript uitstaat. Dit is mijn [progressive enhancement](https://github.com/Bart-Spons/BlokTech1/wiki/Progressive-enhancement). Als de javascript uitstaat dan werkt de website naar behoren.
+
+***
+
+# ✅ CSS
+- voetbalveld
+- navi
