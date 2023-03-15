@@ -19,9 +19,11 @@
 
 ## Client-side component
 * Rendering: Server and Client Components | Next.js. (z.d.). https://beta.nextjs.org/docs/rendering/server-and-client-components 
+* Davis, S. C. (2021, 28 januari). Components: Server-Side vs. Client-Side | CSS-Tricks. CSS-Tricks. https://css-tricks.com/components-server-side-vs-client-side/
 
 ## MongoDB
 * Schaefer, L. (2022, 5 april). Connect to a MongoDB Database Using Node.js. MongoDB. https://www.mongodb.com/blog/post/quick-start-nodejs-mongodb-how-to-get-connected-to-your-database
+* Difference between MongoDB and Mongoose. (z.d.). Stack Overflow. https://stackoverflow.com/questions/28712248/difference-between-mongodb-and-mongoose#:~:text=In%20terms%20of%20Node.,way%20to%20model%20their%20data.
 
 ## Progressive enhancement
 * The power of progressive enhancement - Andy Bell. (z.d.). Andy Bell. https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/
