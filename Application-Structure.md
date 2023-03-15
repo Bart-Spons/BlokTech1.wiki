@@ -1,5 +1,7 @@
 ## Happy flow
-![wireflow_schermen](https://user-images.githubusercontent.com/62010539/225302305-713ecd69-24f9-4227-86cb-6ae0ca24928b.png)
+
+<img width="1023" alt="image" src="https://user-images.githubusercontent.com/62010539/225306329-e1ab7910-7fb1-4092-8c5b-edc422b5f742.png">
+
 
 ***
 
