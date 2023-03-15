@@ -27,6 +27,11 @@
 * The power of progressive enhancement - Andy Bell. (z.d.). Andy Bell. https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/
 * Progressive Enhancement reading list 2021 — ppk. (z.d.). https://www.quirksmode.org/blog/archives/2021/02/progressive_enh_1.html 
 
+## .env en .gitignore
+* npm: dotenv. (z.d.). npm. https://www.npmjs.com/package/dotenv 
+* Git - gitignore Documentation. (z.d.). https://git-scm.com/docs/gitignore
+* Atlassian. (z.d.). .gitignore-bestand - bestanden negeren in Git | Atlassian Git Tutorial. https://www.atlassian.com/nl/git/tutorials/saving-changes/gitignore
+
 ## Templating engine
 * E. (z.d.). GitHub - ericf/express-handlebars: A Handlebars view engine for Express which doesn’t suck. GitHub. https://github.com/ericf/express-handlebars 
 * Handlebars. (z.d.). https://handlebarsjs.com/
